@@ -1,0 +1,182 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0; 
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    margin: 0;
+}
+
+.form-container {
+    width: 800px; 
+    background-color: white;
+    padding: 30px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    font-size: 24px;
+    font-weight: normal;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.general-info-header {
+    background-color: #e0f8e0;
+    color: #4CAF50;
+    padding: 5px 15px;
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    width: fit-content;
+    border: 1px solid #c2ecc2;
+    border-bottom: none;
+    position: relative;
+    top: 1px;
+}
+
+.main-form-content {
+    display: flex;
+    gap: 20px;
+    border: 1px solid #c2ecc2; 
+    padding: 20px 10px 10px 10px;
+    border-radius: 0 4px 4px 4px;
+}
+
+.info-box {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #c2ecc2;
+    border-radius: 4px;
+    background-color: #f7fff7; 
+}
+
+.info-box h2 {
+    font-size: 14px;
+    font-weight: bold;
+    color: #555;
+    margin-top: 0;
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #c2ecc2;
+}
+
+.form-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    position: relative;
+    height: 30px;
+}
+
+.form-row label {
+    width: 120px;
+    font-size: 13px;
+    color: #333;
+    text-align: right;
+    padding-right: 10px;
+}
+
+.form-row input[type="text"],
+.form-row input[type="email"],
+.form-row input[type="url"] {
+    flex-grow: 1; 
+    padding: 5px;
+    border: 1px solid #c2ecc2;
+    background-color: #e6ffe6;
+    height: 18px;
+    box-sizing: border-box;
+}
+
+.highlight input[type="text"] {
+    background-color: #fff9e6; 
+    border-color: #ffcc00;
+}
+
+.required-asterisk {
+    color: red;
+    font-size: 18px;
+    margin-left: 5px;
+    position: absolute;
+    right: 0; 
+}
+
+.gender-options {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    flex-grow: 1;
+}
+
+.gender-options input[type="radio"] {
+    appearance: none;
+    width: 12px;
+    height: 12px;
+    border: 1px solid #888;
+    border-radius: 50%;
+    outline: none;
+    cursor: pointer;
+    background-color: white;
+    position: relative;
+    top: 1px;
+}
+
+.gender-options input[type="radio"]:checked {
+    border-color: #5cb85c;
+    background-color: #5cb85c; 
+    box-shadow: inset 0 0 0 3px white; 
+}
+
+.gender-options label {
+    width: auto; 
+    text-align: left;
+    padding: 0;
+    font-weight: normal;
+}
+
+.form-row input[id="birth-date"] {
+    flex-grow: 1;
+    max-width: 100px; 
+    margin-right: 5px;
+}
+
+.calendar-btn {
+    background-color: #5cb85c; 
+    color: white;
+    border: 1px solid #4cae4c;
+    padding: 0 10px;
+    height: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-right: 10px; 
+}
+
+.footer-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 15px;
+}
+
+.language-options {
+    font-size: 14px;
+    color: #333;
+}
+
+.language-options input[type="checkbox"] {
+    margin-left: 20px;
+    margin-right: 5px;
+}
+
+.next-btn {
+    background-color: #5cb85c; 
+    color: white;
+    border: 1px solid #4cae4c;
+    padding: 8px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    text-transform: lowercase;
+}

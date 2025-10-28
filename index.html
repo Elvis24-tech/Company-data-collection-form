@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Data Collection Form</title>
+    </head>
+<body>
+
+    <div class="form-container">
+        <h1>COMPANY DATA COLLECTION FORM</h1>
+
+        <div class="general-info-header">General Info</div>
+
+        <div class="main-form-content">
+            <div class="info-box personal-info">
+                <h2>Personal Info</h2>
+
+                <div class="form-row highlight">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" required>
+                    <span class="required-asterisk">*</span>
+                </div>
+
+                <div class="form-row">
+                    <label for="last-name">Last Name:</label>
+                    <input type="text" id="last-name" required>
+                    <span class="required-asterisk">*</span>
+                </div>
+
+                <div class="form-row">
+                    <label>Gender:</label>
+                    <div class="gender-options">
+                        <input type="radio" id="male" name="gender" value="male" checked>
+                        <label for="male">Male</label>
+                        <input type="radio" id="female" name="gender" value="female">
+                        <label for="female">Female</label>
+                    </div>
+                    <span class="required-asterisk">*</span>
+                </div>
+
+                <div class="form-row">
+                    <label for="birth-date">Birth Date:</label>
+                    <input type="text" id="birth-date">
+                    <button class="calendar-btn">...</button>
+                    <span class="required-asterisk">*</span>
+                </div>
+
+                <div class="form-row">
+                    <label for="address-p">Address:</label>
+                    <input type="text" id="address-p">
+                </div>
+
+                <div class="form-row">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" required>
+                    <span class="required-asterisk">*</span>
+                </div>
+            </div>
+
+            <div class="info-box business-info">
+                <h2>Business Info</h2>
+
+                <div class="form-row">
+                    <label for="company-name">Company Name:</label>
+                    <input type="text" id="company-name">
+                </div>
+
+                <div class="form-row">
+                    <label for="address-b">Address:</label>
+                    <input type="text" id="address-b">
+                </div>
+
+                <div class="form-row">
+                    <label for="phone-fax">Phone/Fax:</label>
+                    <input type="text" id="phone-fax">
+                </div>
+
+                <div class="form-row">
+                    <label for="contact-name">Contact name:</label>
+                    <input type="text" id="contact-name">
+                </div>
+
+                <div class="form-row">
+                    <label for="contact-email">Contact's e-mail:</label>
+                    <input type="email" id="contact-email">
+                </div>
+
+                <div class="form-row">
+                    <label for="website">Website:</label>
+                    <input type="url" id="website">
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-controls">
+            <div class="language-options">
+                <span>Languages:</span>
+                <input type="checkbox" id="english">
+                <label for="english">English</label>
+
+                <input type="checkbox" id="swahili">
+                <label for="swahili">Swahili</label>
+
+                <input type="checkbox" id="french">
+                <label for="french">French</label>
+
+                <input type="checkbox" id="spanish">
+                <label for="spanish">Spanish</label>
+            </div>
+
+            <button class="next-btn">next</button>
+        </div>
+<link rel="stylesheet" href="style.css">
+    </div>
+
+</body>
+</html>
