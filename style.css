@@ -87,13 +87,20 @@ h1 {
     background-color: #e6ffe6;
     height: 18px;
     box-sizing: border-box;
+    transition: background-color 0.2s ease-in-out, border-color 0.2s ease-in-out;
+}
+.form-row input[type="text"]:focus,
+.form-row input[type="email"]:focus,
+.form-row input[type="url"]:focus {
+    background-color: #fff9e6; 
+    border-color: #ffcc00; 
+    outline: none; 
 }
 
 .highlight input[type="text"] {
-    background-color: #fff9e6; 
-    border-color: #ffcc00;
+    background-color: #e6ffe6; 
+    border-color: #c2ecc2; 
 }
-
 .required-asterisk {
     color: red;
     font-size: 18px;
